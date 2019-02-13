@@ -3,4 +3,4 @@
 Here some useful links:
 
 * Development guidelines
-* Testing use cases
+* Testing scenarios
